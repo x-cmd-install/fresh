@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 131975422,
       "digest": "sha256:1d041c0dd021610e43caef8254b4304ffbcae9c15d7b81f2b781d0ca07e3920a",
-      "download_count": 43,
+      "download_count": 47,
       "created_at": "2026-11-30T21:47:51Z",
       "updated_at": "2026-11-30T21:47:55Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-desktop-0.5.10-linux-x86_64.AppImage"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 109,
       "digest": "sha256:0a46374f0db6f264c44a3c3d2eb4ab5b3e58be841ff750b302a3f7e37d1dca11",
-      "download_count": 49,
+      "download_count": 53,
       "created_at": "2026-11-30T21:47:52Z",
       "updated_at": "2026-11-30T21:47:53Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-desktop-0.5.10-linux-x86_64.AppImage.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 264027206,
       "digest": "sha256:8536ba2fdc550aa59997c8d8a32f9ef348183b60ed8e8c3149b850e0b47e9392",
-      "download_count": 14,
+      "download_count": 17,
       "created_at": "2026-11-30T21:47:55Z",
       "updated_at": "2026-11-30T21:48:01Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-desktop-0.5.10-macos-universal.dmg"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:ce1affc109f8f3750cb6f4c73a9660d46adc69823fe19aba125e4640bb002805",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-30T21:47:55Z",
       "updated_at": "2026-11-30T21:47:56Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-desktop-0.5.10-macos-universal.dmg.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 111097287,
       "digest": "sha256:0101dd0d4922347522918f934b125376cb8b702b9a1e90a5f2c6ac676dfeacd3",
-      "download_count": 47,
+      "download_count": 53,
       "created_at": "2026-11-30T21:47:55Z",
       "updated_at": "2026-11-30T21:47:59Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-desktop-0.5.10-windows-x64-setup.exe"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 13085741,
       "digest": "sha256:02d1db05745213c2026b1fc14872c7ff06c278b6583bfeda26a5c35c49468dfe",
-      "download_count": 435,
+      "download_count": 534,
       "created_at": "2026-11-30T21:47:50Z",
       "updated_at": "2026-11-30T21:47:51Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-1.aarch64.rpm"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 100,
       "digest": "sha256:907daceed6d4cab696662665ec765dfeee13a801983cddf325eb2d829d6cc20a",
-      "download_count": 433,
+      "download_count": 530,
       "created_at": "2026-11-30T21:47:50Z",
       "updated_at": "2026-11-30T21:47:50Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-1.aarch64.rpm.sha256"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 12770674,
       "digest": "sha256:1bfd1f5aa7b17ee50fae805e17a7b3f404eb6f61cc2356befdd089418a3c16e3",
-      "download_count": 90,
+      "download_count": 99,
       "created_at": "2026-11-30T21:47:50Z",
       "updated_at": "2026-11-30T21:47:51Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-1.x86_64.rpm"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 99,
       "digest": "sha256:28df25ff45c6bd59a244cb637ecb3da32d82e34ce06c525dd4aeca85109755fb",
-      "download_count": 34,
+      "download_count": 35,
       "created_at": "2026-11-30T21:47:50Z",
       "updated_at": "2026-11-30T21:47:51Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-1.x86_64.rpm.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 15501832,
       "digest": "sha256:984962c9eebcc62a20b28f6ad760e2d7b341848325d0a2445f3acc93ca0ed91f",
-      "download_count": 13,
+      "download_count": 14,
       "created_at": "2026-11-30T21:47:51Z",
       "updated_at": "2026-11-30T21:47:52Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-aarch64.AppImage"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 62824766,
       "digest": "sha256:7390718794b6561db7c7b6b13fae195049f794888a0e84795e29975492b2a8ee",
-      "download_count": 366,
+      "download_count": 411,
       "created_at": "2026-11-30T21:47:45Z",
       "updated_at": "2026-11-30T21:47:47Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-source.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 15763960,
       "digest": "sha256:452262117a924e4bc767a490ff8f812a8bab3e540b94a065b82ef90f92914286",
-      "download_count": 156,
+      "download_count": 177,
       "created_at": "2026-11-30T21:47:51Z",
       "updated_at": "2026-11-30T21:47:52Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-x86_64.AppImage"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 102,
       "digest": "sha256:d892702bdbdea835f2315d10ee58752833d7a8a91864ceaa6c8e8bf0e07580d7",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-11-30T21:47:53Z",
       "updated_at": "2026-11-30T21:47:53Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-x86_64.AppImage.sha256"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 13135560,
       "digest": "sha256:9e6881e5d3d3b4409be98febf0d5f8bb22bbd9394cb7ef8909ff296ed6e34813",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-11-30T21:47:51Z",
       "updated_at": "2026-11-30T21:47:52Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-x86_64.flatpak"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 11965352,
       "digest": "sha256:d52c1a5b5792d38c4f7ec5c19422717f979671cfe3d5e053805815ed0a2a3141",
-      "download_count": 239,
+      "download_count": 255,
       "created_at": "2026-11-30T21:47:42Z",
       "updated_at": "2026-11-30T21:47:43Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-apple-darwin.tar.xz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 107,
       "digest": "sha256:60411614ad7c0bd7e1e1f73e465976cfaffbcae8fb583bb70d3966babbe9ffdc",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-11-30T21:47:44Z",
       "updated_at": "2026-11-30T21:47:44Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-apple-darwin.tar.xz.sha256"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 15750330,
       "digest": "sha256:df60e5af1b5fbd9cc5b1c2833ebd5f25f3e65042d8d08f6bd59a4992b8fb05e2",
-      "download_count": 72,
+      "download_count": 79,
       "created_at": "2026-11-30T21:47:47Z",
       "updated_at": "2026-11-30T21:47:48Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-pc-windows-msvc.zip"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 13338448,
       "digest": "sha256:2d57ed147cd48a883189397b4b0f6b2954aabbcbddb623bba60e7c4673bf4a3b",
-      "download_count": 55,
+      "download_count": 57,
       "created_at": "2026-11-30T21:47:42Z",
       "updated_at": "2026-11-30T21:47:43Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-unknown-linux-gnu.tar.xz"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 112,
       "digest": "sha256:a87d71a93502fb8a128454ca2d11eaf1abbb69052e3a57e6ddc2451ca9ab0931",
-      "download_count": 34,
+      "download_count": 46,
       "created_at": "2026-11-30T21:47:44Z",
       "updated_at": "2026-11-30T21:47:45Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-unknown-linux-gnu.tar.xz.sha256"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 17731674,
       "digest": "sha256:17cd2ea0ab91156c162ef0c87876da659737d0049e1fdb5c0b0629544375ed96",
-      "download_count": 359,
+      "download_count": 429,
       "created_at": "2026-11-30T21:47:45Z",
       "updated_at": "2026-11-30T21:47:46Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-unknown-linux-musl.tar.gz"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 113,
       "digest": "sha256:c4a7c0c856aa025a6ad452c3557444f521dae960980c058332ee43d1141fcce4",
-      "download_count": 325,
+      "download_count": 391,
       "created_at": "2026-11-30T21:47:47Z",
       "updated_at": "2026-11-30T21:47:47Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-unknown-linux-musl.tar.gz.sha256"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 13201772,
       "digest": "sha256:2816c5924bad10b4bcd12cb40179f89c843e1cc4aac59067c25b3f761bfe607f",
-      "download_count": 14,
+      "download_count": 18,
       "created_at": "2026-11-30T21:47:42Z",
       "updated_at": "2026-11-30T21:47:43Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-unknown-linux-musl.tar.xz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 113,
       "digest": "sha256:4e5001b0e2c1bc4017cfb09dc6d135117aec6e756d06c8f63419b5c5211187ce",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-30T21:47:44Z",
       "updated_at": "2026-11-30T21:47:45Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-unknown-linux-musl.tar.xz.sha256"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 16316936,
       "digest": "sha256:13fb62b8ca8b3ba5f3028d6dd68abd342217888bb215e6574ec61b4ee7494380",
-      "download_count": 8,
+      "download_count": 10,
       "created_at": "2026-11-30T21:47:52Z",
       "updated_at": "2026-11-30T21:47:53Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-gui-0.5.10-aarch64.AppImage"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 16570872,
       "digest": "sha256:4e8db318abd317817078c9dc133ae1f9bc140c783f3eedfba0ecc095fd0f740f",
-      "download_count": 11,
+      "download_count": 15,
       "created_at": "2026-11-30T21:47:52Z",
       "updated_at": "2026-11-30T21:47:53Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-gui-0.5.10-x86_64.AppImage"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 106,
       "digest": "sha256:eb54e8392febf764ed9f868352d7d0eba16c6f7c1be9d90fc298ff879e26a32f",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-11-30T21:47:53Z",
       "updated_at": "2026-11-30T21:47:53Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-gui-0.5.10-x86_64.AppImage.sha256"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 18182056,
       "digest": "sha256:1358d4a655656ee7c6e784ddf47ca5127399b5d0ca3863ac98f0c491dcc7c8b5",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-11-30T21:47:53Z",
       "updated_at": "2026-11-30T21:47:54Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-gui-aarch64-0.5.10.pkg"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 34859160,
       "digest": "sha256:d9431b3b337119acb846753e41ce632a77649f399875a68d7440cfa7b1326f2b",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-30T21:47:53Z",
       "updated_at": "2026-11-30T21:47:55Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-gui-universal-0.5.10.pkg"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 11937804,
       "digest": "sha256:2b810a5be63c00e938193471703a27ace61d4c60060e3ca7dee0566fd5350be4",
-      "download_count": 34,
+      "download_count": 38,
       "created_at": "2026-11-30T21:47:42Z",
       "updated_at": "2026-11-30T21:47:43Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-apple-darwin.tar.xz"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 16199211,
       "digest": "sha256:ff68ad7cbe1646fd647fe6db7a0df025bfa6454835374abc0c01614dfb0d9b25",
-      "download_count": 1130,
+      "download_count": 1267,
       "created_at": "2026-11-30T21:47:47Z",
       "updated_at": "2026-11-30T21:47:48Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-pc-windows-msvc.zip"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 106,
       "digest": "sha256:6506500a8fa65a0d60ef033c78d427da159b73f9d70e03623a583f9f339b5d0a",
-      "download_count": 53,
+      "download_count": 54,
       "created_at": "2026-11-30T21:47:48Z",
       "updated_at": "2026-11-30T21:47:48Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-pc-windows-msvc.zip.sha256"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 13158512,
       "digest": "sha256:7ea741b73b2a6b606cdc28f117030d145a13ead9c7538b0993891c6b6044af5c",
-      "download_count": 1558,
+      "download_count": 1715,
       "created_at": "2026-11-30T21:47:43Z",
       "updated_at": "2026-11-30T21:47:44Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-unknown-linux-gnu.tar.xz"
@@ -1723,7 +1723,7 @@
       "state": "uploaded",
       "size": 111,
       "digest": "sha256:527c6525b30ee6561b3e9dde524a60744f68e0269c923ad557e6a8f1a3ea9ea8",
-      "download_count": 57,
+      "download_count": 71,
       "created_at": "2026-11-30T21:47:45Z",
       "updated_at": "2026-11-30T21:47:45Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-unknown-linux-gnu.tar.xz.sha256"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 17450576,
       "digest": "sha256:06fb5399e0f9cf3e7591dd1610eb3edc2543d5adbdc383f5195de2658a438838",
-      "download_count": 1235,
+      "download_count": 1441,
       "created_at": "2026-11-30T21:47:45Z",
       "updated_at": "2026-11-30T21:47:46Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-unknown-linux-musl.tar.gz"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 112,
       "digest": "sha256:0b477cc49797d4b4b381a3a8faef29040f84a98fb246621f15f3f60cdf7cae78",
-      "download_count": 1125,
+      "download_count": 1307,
       "created_at": "2026-11-30T21:47:47Z",
       "updated_at": "2026-11-30T21:47:47Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-unknown-linux-musl.tar.gz.sha256"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 13192024,
       "digest": "sha256:82a4afe6f69878d7ee52226db81ad82cc124d92a93c4983b10debc2ae06c9d66",
-      "download_count": 83,
+      "download_count": 97,
       "created_at": "2026-11-30T21:47:43Z",
       "updated_at": "2026-11-30T21:47:44Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-unknown-linux-musl.tar.xz"
@@ -1867,7 +1867,7 @@
       "state": "uploaded",
       "size": 112,
       "digest": "sha256:3d9f5d44d38211d7313b02f24bca5bcb159f025f4b1f7463ed84ccccec2f2aee",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-11-30T21:47:45Z",
       "updated_at": "2026-11-30T21:47:45Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-unknown-linux-musl.tar.xz.sha256"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 12259568,
       "digest": "sha256:4b0933df8325e5eb9f93a67595d06f0f6b45c11e58a3eb05509a0f41bacc7228",
-      "download_count": 320,
+      "download_count": 371,
       "created_at": "2026-11-30T21:47:48Z",
       "updated_at": "2026-11-30T21:47:49Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10-1_amd64.deb"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 98,
       "digest": "sha256:0a6a7e8c5fe05dd5a910d85806d2b40ef051acf07f9af651d3cb95f858128a77",
-      "download_count": 116,
+      "download_count": 146,
       "created_at": "2026-11-30T21:47:49Z",
       "updated_at": "2026-11-30T21:47:50Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10-1_amd64.deb.sha256"
@@ -2083,7 +2083,7 @@
       "state": "uploaded",
       "size": 9396244,
       "digest": "sha256:a952e714c1b4ae51ca9d88a10b81aa25a4dea800eb15a64d5a2bfea53ed5da0b",
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2026-11-30T21:47:49Z",
       "updated_at": "2026-11-30T21:47:49Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10-1_amd64.debian-testing.deb"
@@ -2119,7 +2119,7 @@
       "state": "uploaded",
       "size": 113,
       "digest": "sha256:f0722442aea9f67310567b0ef1f7c2ec9b18117b03f45c0b5145498a12a726dd",
-      "download_count": 18,
+      "download_count": 19,
       "created_at": "2026-11-30T21:47:49Z",
       "updated_at": "2026-11-30T21:47:50Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10-1_amd64.debian-testing.deb.sha256"
@@ -2155,7 +2155,7 @@
       "state": "uploaded",
       "size": 11801272,
       "digest": "sha256:b5ddfae1d0576a603c81e42727160671d72dc4ec63c9aa6e49624e6ae7b49c8c",
-      "download_count": 48,
+      "download_count": 59,
       "created_at": "2026-11-30T21:47:49Z",
       "updated_at": "2026-11-30T21:47:50Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10-1_arm64.deb"
@@ -2191,7 +2191,7 @@
       "state": "uploaded",
       "size": 98,
       "digest": "sha256:ea847cc1d4a44958be738c42b912e54d0dd789eba8f0f8c1dd232fe6b5879bcc",
-      "download_count": 17,
+      "download_count": 27,
       "created_at": "2026-11-30T21:47:50Z",
       "updated_at": "2026-11-30T21:47:50Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10-1_arm64.deb.sha256"
@@ -2407,7 +2407,7 @@
       "state": "uploaded",
       "size": 17043933,
       "digest": "sha256:4f8964ef3b069640926a17eee600ec399346516c58dd3aed00263f3169252c93",
-      "download_count": 48,
+      "download_count": 53,
       "created_at": "2026-11-30T21:47:47Z",
       "updated_at": "2026-11-30T21:47:48Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-gui-x86_64-pc-windows-msvc.zip"
@@ -2479,7 +2479,7 @@
       "state": "uploaded",
       "size": 5281716,
       "digest": "sha256:cbffd3336e7cb97167b9e5aaa7ddc3f9d353d49d871b8f8dcc320962763f15a4",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-11-30T21:47:44Z",
       "updated_at": "2026-11-30T21:47:44Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-min-size-aarch64-unknown-linux-musl.tar.xz"
@@ -2551,7 +2551,7 @@
       "state": "uploaded",
       "size": 5655972,
       "digest": "sha256:ab3f087ab3e467c4fd11c4d3052eee5882e9c48ee274f15f5c5e1906c21e5a22",
-      "download_count": 18,
+      "download_count": 20,
       "created_at": "2026-11-30T21:47:44Z",
       "updated_at": "2026-11-30T21:47:44Z",
       "browser_download_url": "https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-min-size-x86_64-unknown-linux-musl.tar.xz"
