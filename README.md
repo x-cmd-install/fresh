@@ -14,14 +14,14 @@ x install fresh
 
 ## Code insight
 
-Total: **927,682** lines of code across **2106** files in the top 5 languages.
+Total: **928,514** lines of code across **2109** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Rust | 704,928 | 79,470 | 87,150 | 1552 |
-| Json | 94,204 | 0 | 20 | 117 |
-| TypeScript | 66,956 | 32,059 | 7,815 | 182 |
-| JavaScript | 28,468 | 13,879 | 2,498 | 163 |
+| Json | 94,219 | 0 | 20 | 117 |
+| TypeScript | 66,963 | 32,062 | 7,815 | 182 |
+| JavaScript | 29,240 | 14,219 | 2,566 | 166 |
 | Python | 14,433 | 721 | 2,272 | 92 |
 
 ## Source
@@ -32,105 +32,105 @@ Total: **927,682** lines of code across **2106** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.5.10` (2026-11-30)
+- **Latest**: `v0.5.11` (2026-12-09)
 - **Last commit**: 2026-12-09
 - **Assets in release**: 72
 
 ## Popularity
 
-- **Stars**: 9,699 · **Forks**: 396 · **Open issues**: 1,493 · **Contributors**: 93
+- **Stars**: 9,697 · **Forks**: 395 · **Open issues**: 1,494 · **Contributors**: 93
 
 ## Totals (cumulative)
 
-- **Releases**: 114 · **Merged PRs**: 2110 · **Open PRs**: 77 · **Closed issues**: 1189 · **Open issues**: 304 · **Commits**: 9424
+- **Releases**: 115 · **Merged PRs**: 2113 · **Open PRs**: 77 · **Closed issues**: 1189 · **Open issues**: 305 · **Commits**: 9427
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 2 | 91 | 11 | 63 | 40 | 168 |
-| last60d | 2026-10-10 | 6 | 214 | 21 | 109 | 63 | 295 |
-| 90d | 2026-09-10 | 7 | 322 | 33 | 213 | 97 | 624 |
-| last180d | 2026-06-12 | 18 | 846 | 52 | 472 | 180 | 2299 |
-| 360d | 2025-12-14 | 80 | 1891 | 77 | 1120 | 296 | 7381 |
-| last720d | 2024-12-19 | 100 | 2110 | 77 | 1189 | 304 | 9424 |
+| 30d | 2026-11-10 | 3 | 89 | 10 | 64 | 39 | 171 |
+| last60d | 2026-10-11 | 7 | 210 | 21 | 108 | 63 | 298 |
+| 90d | 2026-09-11 | 8 | 324 | 33 | 213 | 96 | 627 |
+| last180d | 2026-06-13 | 19 | 849 | 52 | 472 | 181 | 2302 |
+| 360d | 2025-12-15 | 80 | 1884 | 77 | 1116 | 296 | 7384 |
+| last720d | 2024-12-20 | 100 | 2113 | 77 | 1189 | 305 | 9427 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [fresh-desktop-0.5.10-linux-x86_64.AppImage](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-desktop-0.5.10-linux-x86_64.AppImage) | 125.9 MiB | `native/linux/x64` |
-| [fresh-desktop-0.5.10-linux-x86_64.AppImage.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-desktop-0.5.10-linux-x86_64.AppImage.sha256) | 109 B | `native/linux/x64` |
-| [fresh-desktop-0.5.10-macos-universal.dmg](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-desktop-0.5.10-macos-universal.dmg) | 251.8 MiB | `native/darwin/x64` |
-| [fresh-desktop-0.5.10-macos-universal.dmg.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-desktop-0.5.10-macos-universal.dmg.sha256) | 107 B | `native/darwin/x64` |
-| [fresh-desktop-0.5.10-windows-x64-setup.exe](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-desktop-0.5.10-windows-x64-setup.exe) | 106.0 MiB | `native/win/x64` |
-| [fresh-desktop-0.5.10-windows-x64-setup.exe.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-desktop-0.5.10-windows-x64-setup.exe.sha256) | 109 B | `native/win/x64` |
-| [fresh-editor-0.5.10-1.aarch64.rpm](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-1.aarch64.rpm) | 12.5 MiB | `runtime/rpm/aarch64` |
-| [fresh-editor-0.5.10-1.aarch64.rpm.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-1.aarch64.rpm.sha256) | 100 B | `other` |
-| [fresh-editor-0.5.10-1.x86_64.rpm](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-1.x86_64.rpm) | 12.2 MiB | `runtime/rpm/x86_64` |
-| [fresh-editor-0.5.10-1.x86_64.rpm.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-1.x86_64.rpm.sha256) | 99 B | `other` |
-| [fresh-editor-0.5.10-aarch64.AppImage](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-aarch64.AppImage) | 14.8 MiB | `other` |
-| [fresh-editor-0.5.10-aarch64.AppImage.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-aarch64.AppImage.sha256) | 103 B | `other` |
-| [fresh-editor-0.5.10-source.tar.gz](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-source.tar.gz) | 59.9 MiB | `native/unknown` |
-| [fresh-editor-0.5.10-source.tar.gz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-source.tar.gz.sha256) | 100 B | `other` |
-| [fresh-editor-0.5.10-x86_64.AppImage](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-x86_64.AppImage) | 15.0 MiB | `other` |
-| [fresh-editor-0.5.10-x86_64.AppImage.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-x86_64.AppImage.sha256) | 102 B | `other` |
-| [fresh-editor-0.5.10-x86_64.flatpak](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-x86_64.flatpak) | 12.5 MiB | `other` |
-| [fresh-editor-0.5.10-x86_64.flatpak.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-0.5.10-x86_64.flatpak.sha256) | 101 B | `other` |
-| [fresh-editor-aarch64-apple-darwin.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-apple-darwin.tar.xz) | 11.4 MiB | `native/darwin/arm64` |
-| [fresh-editor-aarch64-apple-darwin.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-apple-darwin.tar.xz.sha256) | 107 B | `native/darwin/arm64` |
-| [fresh-editor-aarch64-pc-windows-msvc.zip](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-pc-windows-msvc.zip) | 15.0 MiB | `native/win/arm64` |
-| [fresh-editor-aarch64-pc-windows-msvc.zip.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-pc-windows-msvc.zip.sha256) | 107 B | `native/win/arm64` |
-| [fresh-editor-aarch64-unknown-linux-gnu.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-unknown-linux-gnu.tar.xz) | 12.7 MiB | `native/linux/arm64/glibc` |
-| [fresh-editor-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-unknown-linux-gnu.tar.xz.sha256) | 112 B | `native/linux/arm64/glibc` |
-| [fresh-editor-aarch64-unknown-linux-musl.tar.gz](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-unknown-linux-musl.tar.gz) | 16.9 MiB | `native/linux/arm64/musl` |
-| [fresh-editor-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-unknown-linux-musl.tar.gz.sha256) | 113 B | `native/linux/arm64/musl` |
-| [fresh-editor-aarch64-unknown-linux-musl.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-unknown-linux-musl.tar.xz) | 12.6 MiB | `native/linux/arm64/musl` |
-| [fresh-editor-aarch64-unknown-linux-musl.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-aarch64-unknown-linux-musl.tar.xz.sha256) | 113 B | `native/linux/arm64/musl` |
-| [fresh-editor-gui-0.5.10-aarch64.AppImage](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-gui-0.5.10-aarch64.AppImage) | 15.6 MiB | `other` |
-| [fresh-editor-gui-0.5.10-aarch64.AppImage.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-gui-0.5.10-aarch64.AppImage.sha256) | 107 B | `other` |
-| [fresh-editor-gui-0.5.10-x86_64.AppImage](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-gui-0.5.10-x86_64.AppImage) | 15.8 MiB | `other` |
-| [fresh-editor-gui-0.5.10-x86_64.AppImage.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-gui-0.5.10-x86_64.AppImage.sha256) | 106 B | `other` |
-| [fresh-editor-gui-aarch64-0.5.10.pkg](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-gui-aarch64-0.5.10.pkg) | 17.3 MiB | `other` |
-| [fresh-editor-gui-aarch64-0.5.10.pkg.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-gui-aarch64-0.5.10.pkg.sha256) | 102 B | `other` |
-| [fresh-editor-gui-universal-0.5.10.pkg](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-gui-universal-0.5.10.pkg) | 33.2 MiB | `other` |
-| [fresh-editor-gui-universal-0.5.10.pkg.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-gui-universal-0.5.10.pkg.sha256) | 104 B | `other` |
-| [fresh-editor-gui-x86_64-0.5.10.pkg](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-gui-x86_64-0.5.10.pkg) | 17.9 MiB | `other` |
-| [fresh-editor-gui-x86_64-0.5.10.pkg.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-gui-x86_64-0.5.10.pkg.sha256) | 101 B | `other` |
-| [fresh-editor-npm-package.tar.gz](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-npm-package.tar.gz) | 124.1 KiB | `native/unknown` |
-| [fresh-editor-x86_64-apple-darwin.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-apple-darwin.tar.xz) | 11.4 MiB | `native/darwin/x64` |
-| [fresh-editor-x86_64-apple-darwin.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-apple-darwin.tar.xz.sha256) | 106 B | `native/darwin/x64` |
-| [fresh-editor-x86_64-pc-windows-msvc.zip](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-pc-windows-msvc.zip) | 15.4 MiB | `native/win/x64` |
-| [fresh-editor-x86_64-pc-windows-msvc.zip.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-pc-windows-msvc.zip.sha256) | 106 B | `native/win/x64` |
-| [fresh-editor-x86_64-unknown-freebsd.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-unknown-freebsd.tar.xz) | 10.8 MiB | `other` |
-| [fresh-editor-x86_64-unknown-freebsd.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-unknown-freebsd.tar.xz.sha256) | 109 B | `other` |
-| [fresh-editor-x86_64-unknown-linux-gnu.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-unknown-linux-gnu.tar.xz) | 12.5 MiB | `native/linux/x64/glibc` |
-| [fresh-editor-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-unknown-linux-gnu.tar.xz.sha256) | 111 B | `native/linux/x64/glibc` |
-| [fresh-editor-x86_64-unknown-linux-musl.tar.gz](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-unknown-linux-musl.tar.gz) | 16.6 MiB | `native/linux/x64/musl` |
-| [fresh-editor-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-unknown-linux-musl.tar.gz.sha256) | 112 B | `native/linux/x64/musl` |
-| [fresh-editor-x86_64-unknown-linux-musl.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-unknown-linux-musl.tar.xz) | 12.6 MiB | `native/linux/x64/musl` |
-| [fresh-editor-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor-x86_64-unknown-linux-musl.tar.xz.sha256) | 112 B | `native/linux/x64/musl` |
-| [fresh-editor_0.5.10-1.debian-testing-source.tar.gz](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10-1.debian-testing-source.tar.gz) | 10.1 MiB | `native/unknown` |
-| [fresh-editor_0.5.10-1.debian-testing-source.tar.gz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10-1.debian-testing-source.tar.gz.sha256) | 117 B | `other` |
-| [fresh-editor_0.5.10-1.debian.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10-1.debian.tar.xz) | 2.9 KiB | `other` |
-| [fresh-editor_0.5.10-1_amd64.deb](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10-1_amd64.deb) | 11.7 MiB | `runtime/deb/amd64` |
-| [fresh-editor_0.5.10-1_amd64.deb.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10-1_amd64.deb.sha256) | 98 B | `other` |
-| [fresh-editor_0.5.10-1_amd64.debian-testing.deb](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10-1_amd64.debian-testing.deb) | 9.0 MiB | `other` |
-| [fresh-editor_0.5.10-1_amd64.debian-testing.deb.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10-1_amd64.debian-testing.deb.sha256) | 113 B | `other` |
-| [fresh-editor_0.5.10-1_arm64.deb](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10-1_arm64.deb) | 11.3 MiB | `runtime/deb/arm64` |
-| [fresh-editor_0.5.10-1_arm64.deb.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10-1_arm64.deb.sha256) | 98 B | `other` |
-| [fresh-editor_0.5.10-1_arm64.debian-testing.deb](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10-1_arm64.debian-testing.deb) | 8.3 MiB | `other` |
-| [fresh-editor_0.5.10-1_arm64.debian-testing.deb.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10-1_arm64.debian-testing.deb.sha256) | 113 B | `other` |
-| [fresh-editor_0.5.10.orig.tar.gz](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-editor_0.5.10.orig.tar.gz) | 188.5 MiB | `native/unknown` |
-| [fresh-gui-x86_64-pc-windows-msvc.exe](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-gui-x86_64-pc-windows-msvc.exe) | 45.6 MiB | `native/win/x64` |
-| [fresh-gui-x86_64-pc-windows-msvc.exe.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-gui-x86_64-pc-windows-msvc.exe.sha256) | 103 B | `native/win/x64` |
-| [fresh-gui-x86_64-pc-windows-msvc.zip](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-gui-x86_64-pc-windows-msvc.zip) | 16.3 MiB | `native/win/x64` |
-| [fresh-gui-x86_64-pc-windows-msvc.zip.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-gui-x86_64-pc-windows-msvc.zip.sha256) | 103 B | `native/win/x64` |
-| [fresh-min-size-aarch64-unknown-linux-musl.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-min-size-aarch64-unknown-linux-musl.tar.xz) | 5.0 MiB | `native/linux/arm64/musl` |
-| [fresh-min-size-aarch64-unknown-linux-musl.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-min-size-aarch64-unknown-linux-musl.tar.xz.sha256) | 115 B | `native/linux/arm64/musl` |
-| [fresh-min-size-x86_64-unknown-linux-musl.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-min-size-x86_64-unknown-linux-musl.tar.xz) | 5.4 MiB | `native/linux/x64/musl` |
-| [fresh-min-size-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh-min-size-x86_64-unknown-linux-musl.tar.xz.sha256) | 114 B | `native/linux/x64/musl` |
-| [fresh.rb](https://github.com/sinelaw/fresh/releases/download/v0.5.10/fresh.rb) | 1.8 KiB | `other` |
+| [fresh-desktop-0.5.11-linux-x86_64.AppImage](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-desktop-0.5.11-linux-x86_64.AppImage) | 128.7 MiB | `native/linux/x64` |
+| [fresh-desktop-0.5.11-linux-x86_64.AppImage.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-desktop-0.5.11-linux-x86_64.AppImage.sha256) | 109 B | `native/linux/x64` |
+| [fresh-desktop-0.5.11-macos-universal.dmg](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-desktop-0.5.11-macos-universal.dmg) | 258.3 MiB | `native/darwin/x64` |
+| [fresh-desktop-0.5.11-macos-universal.dmg.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-desktop-0.5.11-macos-universal.dmg.sha256) | 107 B | `native/darwin/x64` |
+| [fresh-desktop-0.5.11-windows-x64-setup.exe](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-desktop-0.5.11-windows-x64-setup.exe) | 108.0 MiB | `native/win/x64` |
+| [fresh-desktop-0.5.11-windows-x64-setup.exe.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-desktop-0.5.11-windows-x64-setup.exe.sha256) | 109 B | `native/win/x64` |
+| [fresh-editor-0.5.11-1.aarch64.rpm](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-0.5.11-1.aarch64.rpm) | 15.0 MiB | `runtime/rpm/aarch64` |
+| [fresh-editor-0.5.11-1.aarch64.rpm.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-0.5.11-1.aarch64.rpm.sha256) | 100 B | `other` |
+| [fresh-editor-0.5.11-1.x86_64.rpm](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-0.5.11-1.x86_64.rpm) | 14.5 MiB | `runtime/rpm/x86_64` |
+| [fresh-editor-0.5.11-1.x86_64.rpm.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-0.5.11-1.x86_64.rpm.sha256) | 99 B | `other` |
+| [fresh-editor-0.5.11-aarch64.AppImage](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-0.5.11-aarch64.AppImage) | 17.6 MiB | `other` |
+| [fresh-editor-0.5.11-aarch64.AppImage.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-0.5.11-aarch64.AppImage.sha256) | 103 B | `other` |
+| [fresh-editor-0.5.11-source.tar.gz](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-0.5.11-source.tar.gz) | 60.6 MiB | `native/unknown` |
+| [fresh-editor-0.5.11-source.tar.gz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-0.5.11-source.tar.gz.sha256) | 100 B | `other` |
+| [fresh-editor-0.5.11-x86_64.AppImage](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-0.5.11-x86_64.AppImage) | 17.9 MiB | `other` |
+| [fresh-editor-0.5.11-x86_64.AppImage.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-0.5.11-x86_64.AppImage.sha256) | 102 B | `other` |
+| [fresh-editor-0.5.11-x86_64.flatpak](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-0.5.11-x86_64.flatpak) | 14.7 MiB | `other` |
+| [fresh-editor-0.5.11-x86_64.flatpak.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-0.5.11-x86_64.flatpak.sha256) | 101 B | `other` |
+| [fresh-editor-aarch64-apple-darwin.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-aarch64-apple-darwin.tar.xz) | 13.7 MiB | `native/darwin/arm64` |
+| [fresh-editor-aarch64-apple-darwin.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-aarch64-apple-darwin.tar.xz.sha256) | 107 B | `native/darwin/arm64` |
+| [fresh-editor-aarch64-pc-windows-msvc.zip](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-aarch64-pc-windows-msvc.zip) | 18.2 MiB | `native/win/arm64` |
+| [fresh-editor-aarch64-pc-windows-msvc.zip.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-aarch64-pc-windows-msvc.zip.sha256) | 107 B | `native/win/arm64` |
+| [fresh-editor-aarch64-unknown-linux-gnu.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-aarch64-unknown-linux-gnu.tar.xz) | 15.1 MiB | `native/linux/arm64/glibc` |
+| [fresh-editor-aarch64-unknown-linux-gnu.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-aarch64-unknown-linux-gnu.tar.xz.sha256) | 112 B | `native/linux/arm64/glibc` |
+| [fresh-editor-aarch64-unknown-linux-musl.tar.gz](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-aarch64-unknown-linux-musl.tar.gz) | 20.3 MiB | `native/linux/arm64/musl` |
+| [fresh-editor-aarch64-unknown-linux-musl.tar.gz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-aarch64-unknown-linux-musl.tar.gz.sha256) | 113 B | `native/linux/arm64/musl` |
+| [fresh-editor-aarch64-unknown-linux-musl.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-aarch64-unknown-linux-musl.tar.xz) | 15.0 MiB | `native/linux/arm64/musl` |
+| [fresh-editor-aarch64-unknown-linux-musl.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-aarch64-unknown-linux-musl.tar.xz.sha256) | 113 B | `native/linux/arm64/musl` |
+| [fresh-editor-gui-0.5.11-aarch64.AppImage](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-gui-0.5.11-aarch64.AppImage) | 16.7 MiB | `other` |
+| [fresh-editor-gui-0.5.11-aarch64.AppImage.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-gui-0.5.11-aarch64.AppImage.sha256) | 107 B | `other` |
+| [fresh-editor-gui-0.5.11-x86_64.AppImage](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-gui-0.5.11-x86_64.AppImage) | 17.0 MiB | `other` |
+| [fresh-editor-gui-0.5.11-x86_64.AppImage.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-gui-0.5.11-x86_64.AppImage.sha256) | 106 B | `other` |
+| [fresh-editor-gui-aarch64-0.5.11.pkg](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-gui-aarch64-0.5.11.pkg) | 18.6 MiB | `other` |
+| [fresh-editor-gui-aarch64-0.5.11.pkg.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-gui-aarch64-0.5.11.pkg.sha256) | 102 B | `other` |
+| [fresh-editor-gui-universal-0.5.11.pkg](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-gui-universal-0.5.11.pkg) | 35.9 MiB | `other` |
+| [fresh-editor-gui-universal-0.5.11.pkg.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-gui-universal-0.5.11.pkg.sha256) | 104 B | `other` |
+| [fresh-editor-gui-x86_64-0.5.11.pkg](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-gui-x86_64-0.5.11.pkg) | 19.3 MiB | `other` |
+| [fresh-editor-gui-x86_64-0.5.11.pkg.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-gui-x86_64-0.5.11.pkg.sha256) | 101 B | `other` |
+| [fresh-editor-npm-package.tar.gz](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-npm-package.tar.gz) | 125.3 KiB | `native/unknown` |
+| [fresh-editor-x86_64-apple-darwin.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-x86_64-apple-darwin.tar.xz) | 13.7 MiB | `native/darwin/x64` |
+| [fresh-editor-x86_64-apple-darwin.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-x86_64-apple-darwin.tar.xz.sha256) | 106 B | `native/darwin/x64` |
+| [fresh-editor-x86_64-pc-windows-msvc.zip](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-x86_64-pc-windows-msvc.zip) | 18.8 MiB | `native/win/x64` |
+| [fresh-editor-x86_64-pc-windows-msvc.zip.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-x86_64-pc-windows-msvc.zip.sha256) | 106 B | `native/win/x64` |
+| [fresh-editor-x86_64-unknown-freebsd.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-x86_64-unknown-freebsd.tar.xz) | 11.8 MiB | `other` |
+| [fresh-editor-x86_64-unknown-freebsd.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-x86_64-unknown-freebsd.tar.xz.sha256) | 109 B | `other` |
+| [fresh-editor-x86_64-unknown-linux-gnu.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-x86_64-unknown-linux-gnu.tar.xz) | 14.9 MiB | `native/linux/x64/glibc` |
+| [fresh-editor-x86_64-unknown-linux-gnu.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-x86_64-unknown-linux-gnu.tar.xz.sha256) | 111 B | `native/linux/x64/glibc` |
+| [fresh-editor-x86_64-unknown-linux-musl.tar.gz](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-x86_64-unknown-linux-musl.tar.gz) | 19.9 MiB | `native/linux/x64/musl` |
+| [fresh-editor-x86_64-unknown-linux-musl.tar.gz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-x86_64-unknown-linux-musl.tar.gz.sha256) | 112 B | `native/linux/x64/musl` |
+| [fresh-editor-x86_64-unknown-linux-musl.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-x86_64-unknown-linux-musl.tar.xz) | 14.9 MiB | `native/linux/x64/musl` |
+| [fresh-editor-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor-x86_64-unknown-linux-musl.tar.xz.sha256) | 112 B | `native/linux/x64/musl` |
+| [fresh-editor_0.5.11-1.debian-testing-source.tar.gz](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor_0.5.11-1.debian-testing-source.tar.gz) | 10.5 MiB | `native/unknown` |
+| [fresh-editor_0.5.11-1.debian-testing-source.tar.gz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor_0.5.11-1.debian-testing-source.tar.gz.sha256) | 117 B | `other` |
+| [fresh-editor_0.5.11-1.debian.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor_0.5.11-1.debian.tar.xz) | 2.9 KiB | `other` |
+| [fresh-editor_0.5.11-1_amd64.deb](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor_0.5.11-1_amd64.deb) | 13.8 MiB | `runtime/deb/amd64` |
+| [fresh-editor_0.5.11-1_amd64.deb.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor_0.5.11-1_amd64.deb.sha256) | 98 B | `other` |
+| [fresh-editor_0.5.11-1_amd64.debian-testing.deb](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor_0.5.11-1_amd64.debian-testing.deb) | 9.8 MiB | `other` |
+| [fresh-editor_0.5.11-1_amd64.debian-testing.deb.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor_0.5.11-1_amd64.debian-testing.deb.sha256) | 113 B | `other` |
+| [fresh-editor_0.5.11-1_arm64.deb](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor_0.5.11-1_arm64.deb) | 13.5 MiB | `runtime/deb/arm64` |
+| [fresh-editor_0.5.11-1_arm64.deb.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor_0.5.11-1_arm64.deb.sha256) | 98 B | `other` |
+| [fresh-editor_0.5.11-1_arm64.debian-testing.deb](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor_0.5.11-1_arm64.debian-testing.deb) | 9.1 MiB | `other` |
+| [fresh-editor_0.5.11-1_arm64.debian-testing.deb.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor_0.5.11-1_arm64.debian-testing.deb.sha256) | 113 B | `other` |
+| [fresh-editor_0.5.11.orig.tar.gz](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-editor_0.5.11.orig.tar.gz) | 188.9 MiB | `native/unknown` |
+| [fresh-gui-x86_64-pc-windows-msvc.exe](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-gui-x86_64-pc-windows-msvc.exe) | 49.6 MiB | `native/win/x64` |
+| [fresh-gui-x86_64-pc-windows-msvc.exe.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-gui-x86_64-pc-windows-msvc.exe.sha256) | 103 B | `native/win/x64` |
+| [fresh-gui-x86_64-pc-windows-msvc.zip](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-gui-x86_64-pc-windows-msvc.zip) | 17.7 MiB | `native/win/x64` |
+| [fresh-gui-x86_64-pc-windows-msvc.zip.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-gui-x86_64-pc-windows-msvc.zip.sha256) | 103 B | `native/win/x64` |
+| [fresh-min-size-aarch64-unknown-linux-musl.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-min-size-aarch64-unknown-linux-musl.tar.xz) | 5.7 MiB | `native/linux/arm64/musl` |
+| [fresh-min-size-aarch64-unknown-linux-musl.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-min-size-aarch64-unknown-linux-musl.tar.xz.sha256) | 115 B | `native/linux/arm64/musl` |
+| [fresh-min-size-x86_64-unknown-linux-musl.tar.xz](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-min-size-x86_64-unknown-linux-musl.tar.xz) | 6.1 MiB | `native/linux/x64/musl` |
+| [fresh-min-size-x86_64-unknown-linux-musl.tar.xz.sha256](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh-min-size-x86_64-unknown-linux-musl.tar.xz.sha256) | 114 B | `native/linux/x64/musl` |
+| [fresh.rb](https://github.com/sinelaw/fresh/releases/download/v0.5.11/fresh.rb) | 1.8 KiB | `other` |
 
 ## Improve this data
 
@@ -141,4 +141,4 @@ Install metadata for fresh lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:36:07Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:05:19Z._
