@@ -14,15 +14,15 @@ x install fresh
 
 ## Code insight
 
-Total: **995,450** lines of code across **2314** files in the top 5 languages.
+Total: **1,004,030** lines of code across **2342** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 735,044 | 81,407 | 89,320 | 1615 |
-| Json | 114,785 | 0 | 20 | 187 |
-| TypeScript | 78,391 | 35,018 | 8,508 | 224 |
-| JavaScript | 32,001 | 17,123 | 2,944 | 187 |
-| Python | 15,416 | 775 | 2,378 | 101 |
+| Rust | 741,083 | 81,636 | 89,696 | 1630 |
+| Json | 115,509 | 0 | 20 | 189 |
+| TypeScript | 79,921 | 35,483 | 8,639 | 234 |
+| JavaScript | 32,277 | 17,247 | 2,973 | 188 |
+| Python | 15,417 | 777 | 2,378 | 101 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **995,450** lines of code across **2314** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.13` (2026-12-18)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-22
 - **Assets in release**: 78
 
 ## Popularity
 
-- **Stars**: 9,825 · **Forks**: 403 · **Open issues**: 1,518 · **Contributors**: 95
+- **Stars**: 9,830 · **Forks**: 403 · **Open issues**: 1,519 · **Contributors**: 95
 
 ## Totals (cumulative)
 
-- **Releases**: 116 · **Merged PRs**: 2172 · **Open PRs**: 83 · **Closed issues**: 1202 · **Open issues**: 316 · **Commits**: 9486
+- **Releases**: 116 · **Merged PRs**: 2176 · **Open PRs**: 81 · **Closed issues**: 1204 · **Open issues**: 315 · **Commits**: 9490
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 3 | 112 | 15 | 32 | 34 | 131 |
-| last60d | 2026-10-23 | 6 | 216 | 20 | 105 | 70 | 297 |
-| 90d | 2026-09-23 | 9 | 335 | 32 | 194 | 92 | 419 |
-| last180d | 2026-06-25 | 19 | 795 | 53 | 446 | 187 | 2057 |
-| 360d | 2025-12-27 | 72 | 1887 | 83 | 1046 | 296 | 6974 |
-| last720d | 2025-01-01 | 100 | 2172 | 83 | 1202 | 316 | 9464 |
+| 30d | 2026-11-23 | 3 | 116 | 12 | 29 | 34 | 135 |
+| last60d | 2026-10-24 | 6 | 216 | 18 | 104 | 68 | 301 |
+| 90d | 2026-09-24 | 9 | 331 | 30 | 194 | 91 | 423 |
+| last180d | 2026-06-26 | 19 | 798 | 51 | 448 | 185 | 2061 |
+| 360d | 2025-12-28 | 71 | 1883 | 81 | 1040 | 295 | 6978 |
+| last720d | 2025-01-02 | 100 | 2176 | 81 | 1204 | 315 | 9467 |
 
 ## Release assets
 
@@ -147,4 +147,4 @@ Install metadata for fresh lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:33:39Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:02:35Z._
